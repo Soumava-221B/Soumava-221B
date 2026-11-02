@@ -29,7 +29,7 @@ role:      Full Stack Developer
 location:  Bengaluru, India
 pronouns:  he/him
 
-currently: Architecting SIA Health — a health-coaching
+currently: Architecting Sia Health — a health-coaching
            platform spanning a FastAPI/PostgreSQL backend,
            a React admin portal in daily production use,
            and a Kotlin Android app bound for the Play Store.
@@ -46,7 +46,7 @@ open_to:   full-time opportunities
 <table>
 <tr>
 <td width="33%" valign="top">
-<h4 align="center">SIA Health</h4>
+<h4 align="center">Sia Health</h4>
 <p align="center">
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
