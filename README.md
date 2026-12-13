@@ -23,7 +23,7 @@
 
 Full-stack developer based in Bengaluru with 2+ years of experience designing and shipping production web, API, and mobile systems end-to-end.
 
-Currently architecting **Sia Health** — a health-coaching platform spanning a FastAPI/PostgreSQL backend, a React admin portal in daily production use, and a native Kotlin Android app. I also contribute regularly to open source, with 40+ merged pull requests.
+Currently architecting **Sia Health** — a health-coaching platform spanning a FastAPI/PostgreSQL backend, a React admin portal in daily production use, and a native Kotlin Android app. I also contribute regularly to open source.
 
 - **Focus:** Backend architecture · Native Android · Open source
 - **Education:** B.Tech in Computer Science — Siksha 'O' Anusandhan University
